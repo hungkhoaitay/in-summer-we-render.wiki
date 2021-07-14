@@ -10,7 +10,7 @@ where `original.png` is the image of the original point cloud and `reconstructed
 3. What to compare?  We consider the following point clouds:
 
 - X. Original uncompressed point cloud: These are downloaded from 8i.
-- Y. Compressed-decompressed point cloud: These are compressed and then uncompressed using VPCC default test configuration.  (Can be downloaded from this [Google Drive](https://drive.google.com/folderview?id=11ulHbZBr5mSbU6UscQa7X0j4OQy57vKw) under `<model>/no_drop` directory)
+- Y. Compressed-decompressed point cloud: These are compressed and then uncompressed using VPCC default test configuration.  (Can be downloaded from this [Google Drive](https://drive.google.com/folderview?id=11ulHbZBr5mSbU6UscQa7X0j4OQy57vKw) under `<sequence>/no_drop` directory)
 - Z. Recovered point cloud: E.g., Interpolated point cloud (e.g., recovered Y2 from Y1 and Y3)
 
 Calculating PSNR(X, Y) and SSIM(X, Y) gives as the baseline.  The error introduced here are only due to compression artifacts.
